@@ -1,0 +1,8 @@
+# Never commit real credentials or local policy.
+.env
+service-account*.json
+*-firebase-adminsdk-*.json
+policy.json
+.venv/
+__pycache__/
+.pytest_cache/

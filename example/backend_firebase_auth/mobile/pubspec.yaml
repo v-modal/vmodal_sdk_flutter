@@ -1,0 +1,25 @@
+name: vmodal_firebase_auth_example
+description: Minimal Flutter app that signs in with Firebase Auth and gets VModal access from its own backend.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.12.0 <4.0.0'
+  flutter: '>=3.44.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^5.3.0
+  firebase_auth: ^7.2.0
+  http: ^1.6.0
+  vmodal_sdk_flutter:
+    path: ../../..
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

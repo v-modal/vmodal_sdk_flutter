@@ -1,0 +1,28 @@
+{
+  "default": {
+    "grants": [
+      {
+        "grant_id": "my_library",
+        "collection_id": "replace_with_collection_id",
+        "stream_name": "replace_with_stream_name",
+        "mode": "vid_file",
+        "actions": ["discover", "search", "media"],
+        "collection_wide": false
+      }
+    ]
+  },
+  "users": {
+    "REPLACE_WITH_FIREBASE_UID": {
+      "grants": [
+        {
+          "grant_id": "my_library",
+          "collection_id": "replace_with_private_collection_id",
+          "stream_name": "replace_with_stream_name",
+          "mode": "vid_file",
+          "actions": ["discover", "search", "media"],
+          "collection_wide": false
+        }
+      ]
+    }
+  }
+}
